@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d8078483-4286-497c-93e6-edcab5347428" name="更改" comment="streamlit的基本使用和使用python调用第三方api大模型，进行回答。" />
+    <list default="true" id="d8078483-4286-497c-93e6-edcab5347428" name="更改" comment="streamlit的基本使用和使用python调用第三方api大模型，进行回答。">
+      <change afterPath="$PROJECT_DIR$/实战demo/ai_partner.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,6 +23,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/实战demo/ai_partner.py" root0="SKIP_INSPECTION" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
 }</component>
@@ -31,20 +37,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.use-deepseek-api.executor": "Run",
-    "Python.数字.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.Streamlit基本使用.executor&quot;: &quot;Run&quot;,
+    &quot;Python.use-deepseek-api.executor&quot;: &quot;Run&quot;,
+    &quot;Python.数字.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Projects/personal/pythonProject/fastapi_frist_demo&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Projects\personal\pythonProject\ai-agent-demo-py\streamlit和python调用大模型初体验" />
+    </key>
+  </component>
   <component name="RunManager" selected="Python.Streamlit基本使用">
     <configuration name="Streamlit基本使用" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="ai-agent-demo-py" />
@@ -116,7 +129,9 @@
       <option name="presentableId" value="Default" />
       <updated>1797510595337</updated>
       <workItem from="1797510595832" duration="7954000" />
-      <workItem from="1797576795036" duration="3478000" />
+      <workItem from="1797576795036" duration="3981000" />
+      <workItem from="1797769074140" duration="161000" />
+      <workItem from="1798013086992" duration="2799000" />
     </task>
     <task id="LOCAL-00001" summary="streamlit的基本使用和使用python调用第三方api大模型，进行回答。">
       <option name="closed" value="true" />
@@ -126,7 +141,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797581404040</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="streamlit的基本使用和使用python调用第三方api大模型，进行回答。">
+      <option name="closed" value="true" />
+      <created>1797581695233</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797581695233</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -148,7 +171,8 @@
     <option name="LAST_COMMIT_MESSAGE" value="streamlit的基本使用和使用python调用第三方api大模型，进行回答。" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/ai_agent_demo_py$use_deepseek_api.coverage" NAME="use-deepseek-api 覆盖结果" MODIFIED="1797578226917" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/ai_agent_demo_py$Streamlit.coverage" NAME="Streamlit基本使用 覆盖结果" MODIFIED="1797581619079" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/streamlit和python调用大模型初体验" />
+    <SUITE FILE_PATH="coverage/ai_agent_demo_py$use_deepseek_api.coverage" NAME="use-deepseek-api 覆盖结果" MODIFIED="1797581606149" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/streamlit和python调用大模型初体验" />
     <SUITE FILE_PATH="coverage/ai_agent_demo_py$.coverage" NAME="数字 覆盖结果" MODIFIED="1797512353871" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Python速览" />
   </component>
 </project>
